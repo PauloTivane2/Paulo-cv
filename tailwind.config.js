@@ -55,7 +55,7 @@ module.exports = {
         },
       },
       fontFamily: {
-        sans: ['var(--font-poppins)', 'Poppins', 'system-ui', 'sans-serif'],
+        sans: ['var(--font-space-mono)', 'var(--font-poppins)', 'Poppins', 'system-ui', 'sans-serif'],
         serif: ['var(--font-lato)', 'Lato', 'Georgia', 'serif'],
         mono: ['var(--font-space-mono)', 'Space Mono', 'monospace'],
       },

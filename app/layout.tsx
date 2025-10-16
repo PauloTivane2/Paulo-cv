@@ -38,7 +38,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${poppins.variable} ${lato.variable} ${spaceMono.variable} font-sans antialiased`}>
+      <body className={`${poppins.variable} ${lato.variable} ${spaceMono.variable} font-mono antialiased`}>
         {children}
         <Analytics />
       </body>
